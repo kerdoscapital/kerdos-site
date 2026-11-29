@@ -82,5 +82,11 @@
   "time": "08:30",
   "event": "Jobs report (December)",
   "feeds": "Stocks desk input"
+ },
+ {
+  "date": "2027-01-13",
+  "time": "08:30",
+  "event": "CPI inflation (December)",
+  "feeds": "Stocks desk input"
  }
 ]
