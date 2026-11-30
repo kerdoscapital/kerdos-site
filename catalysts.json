@@ -88,5 +88,11 @@
   "time": "08:30",
   "event": "CPI inflation (December)",
   "feeds": "Stocks desk input"
+ },
+ {
+  "date": "2027-01-14",
+  "time": "08:30",
+  "event": "Producer prices (December)",
+  "feeds": "Market event"
  }
 ]
