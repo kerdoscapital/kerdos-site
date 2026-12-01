@@ -1,15 +1,15 @@
 {
- "asof": "2026-11-28",
- "generated": "2026-11-30 04:22 UTC",
- "price": 59320.0,
- "chg1": -0.9,
- "chg7": -1.3,
- "chg30": -23.7,
- "mtd": -24.2,
- "ytd": -32.2,
+ "asof": "2026-11-29",
+ "generated": "2026-12-01 04:23 UTC",
+ "price": 59963.0,
+ "chg1": 1.1,
+ "chg7": -1.9,
+ "chg30": -22.3,
+ "mtd": -23.4,
+ "ytd": -31.5,
  "regime": "Correction",
  "regime_since": "2026-11-16",
- "regime_days": 13,
+ "regime_days": 14,
  "prev_regime": "Neutral",
  "signal": "Bearish",
  "exposure": 0.5,
@@ -24,25 +24,25 @@
   "deep_dd": -0.5,
   "deep_release": "signal turns Bullish (v4 latch)",
   "bottom_macro": -0.2,
-  "dd": -52.5,
+  "dd": -52.0,
   "deep": true,
   "macro": -0.195,
   "above_20w": false,
-  "m20w": 73738.0
+  "m20w": 73549.0
  },
  "v3": {
   "floor": {
    "active": false,
-   "m200w": 68161.0,
+   "m200w": 68342.0,
    "below_200w": true,
-   "ratio": 0.87,
+   "ratio": 0.88,
    "stop": 0.25
   },
   "pi": {
    "active": false,
    "days": 120,
-   "m111": 76032.0,
-   "m350x2": 148457.0,
+   "m111": 75997.0,
+   "m350x2": 148296.0,
    "gap": -48.8,
    "last_cross": "2021-04-12"
   }
@@ -248,34 +248,34 @@
   },
   {
    "year": 2026,
-   "strategy": -13.7,
-   "buyhold": -32.2,
+   "strategy": -13.2,
+   "buyhold": -31.5,
    "old": -23.5
   }
  ],
  "start_years": [
   {
    "start": "2015",
-   "cagr": 91.9,
-   "bh": 55.0,
+   "cagr": 92.0,
+   "bh": 55.1,
    "maxdd": -50.0,
    "bh_dd": -84.0,
    "sharpe": 1.49,
-   "bh_sharpe": 0.96
+   "bh_sharpe": 0.97
   },
   {
    "start": "2018",
-   "cagr": 47.4,
-   "bh": 17.7,
+   "cagr": 47.5,
+   "bh": 17.8,
    "maxdd": -50.0,
    "bh_dd": -81.0,
-   "sharpe": 1.02,
+   "sharpe": 1.03,
    "bh_sharpe": 0.54
   },
   {
    "start": "2021",
-   "cagr": 36.2,
-   "bh": 12.9,
+   "cagr": 36.3,
+   "bh": 13.1,
    "maxdd": -36.0,
    "bh_dd": -77.0,
    "sharpe": 0.88,
@@ -283,28 +283,28 @@
   },
   {
    "start": "2023",
-   "cagr": 38.8,
-   "bh": 38.6,
+   "cagr": 39.0,
+   "bh": 39.0,
    "maxdd": -36.0,
    "bh_dd": -53.0,
    "sharpe": 0.93,
-   "bh_sharpe": 0.84
+   "bh_sharpe": 0.85
   }
  ],
- "score": -0.298,
- "score_raw": -0.303,
- "score_5d_ago": -0.303,
- "score_30d_ago": 0.114,
+ "score": -0.299,
+ "score_raw": -0.301,
+ "score_5d_ago": -0.314,
+ "score_30d_ago": 0.093,
  "score_pctile": 19,
  "thresholds": {
   "bull": 0.2,
   "bear": -0.15
  },
- "need_bull": 0.498,
- "need_bear": 0.148,
+ "need_bull": 0.499,
+ "need_bear": 0.149,
  "groups": {
-  "trend": -0.702,
-  "momentum": -0.852,
+  "trend": -0.698,
+  "momentum": -0.846,
   "macro": -0.195,
   "valuation": 0.55,
   "cycle": 0.119
@@ -322,18 +322,18 @@
    "group": "trend",
    "label": "Price vs 200-day MA",
    "weight": 0.09,
-   "signal": -0.94,
-   "reading": "\u221217.3% vs $71,709",
-   "contribution": -0.084
+   "signal": -0.93,
+   "reading": "\u221216.3% vs $71,612",
+   "contribution": -0.083
   },
   {
    "key": "f_vs20w",
    "group": "trend",
    "label": "Price vs 20-week MA",
    "weight": 0.06,
-   "signal": -0.96,
-   "reading": "\u221219.6% vs $73,738",
-   "contribution": -0.058
+   "signal": -0.95,
+   "reading": "\u221218.5% vs $73,549",
+   "contribution": -0.057
   },
   {
    "key": "f_vs50w",
@@ -341,7 +341,7 @@
    "label": "Price vs 50-week MA",
    "weight": 0.075,
    "signal": -0.96,
-   "reading": "\u221220.1% vs $74,228",
+   "reading": "\u221219.1% vs $74,148",
    "contribution": -0.072
   },
   {
@@ -349,9 +349,9 @@
    "group": "trend",
    "label": "200-day MA slope",
    "weight": 0.045,
-   "signal": -0.58,
-   "reading": "\u22122.00% over 20 days",
-   "contribution": -0.026
+   "signal": -0.61,
+   "reading": "\u22122.11% over 20 days",
+   "contribution": -0.027
   },
   {
    "key": "f_cross",
@@ -367,9 +367,9 @@
    "group": "momentum",
    "label": "30-day return",
    "weight": 0.0525,
-   "signal": -0.92,
-   "reading": "\u221223.7%",
-   "contribution": -0.048
+   "signal": -0.9,
+   "reading": "\u221222.3%",
+   "contribution": -0.047
   },
   {
    "key": "f_mom90",
@@ -386,7 +386,7 @@
    "label": "RSI (14-day)",
    "weight": 0.045,
    "signal": -1.0,
-   "reading": "RSI 26.0",
+   "reading": "RSI 29.1",
    "contribution": -0.045
   },
   {
@@ -449,7 +449,7 @@
    "label": "Price vs 200-week MA",
    "weight": 0.0825,
    "signal": 1.0,
-   "reading": "0.87x the 200-week MA (68,161)",
+   "reading": "0.88x the 200-week MA (68,342)",
    "contribution": 0.083
   },
   {
@@ -458,7 +458,7 @@
    "label": "Mayer multiple extremes",
    "weight": 0.0675,
    "signal": 0.0,
-   "reading": "Mayer multiple 0.83",
+   "reading": "Mayer multiple 0.84",
    "contribution": 0.0
   },
   {
@@ -467,7 +467,7 @@
    "label": "4-year cycle phase",
    "weight": 0.065,
    "signal": -0.25,
-   "reading": "418 days since ATH, 52.5% below it",
+   "reading": "419 days since ATH, 52.0% below it",
    "contribution": -0.016
   },
   {
@@ -481,12 +481,12 @@
   }
  ],
  "analog": {
-  "n": 550,
-  "med30": 1.3,
+  "n": 549,
+  "med30": 1.4,
   "pos30": 55.0,
   "q10_30": -16.2,
   "q90_30": 24.1,
-  "med90": 4.6,
+  "med90": 4.2,
   "pos90": 56.0
  },
  "by_regime": {
@@ -505,7 +505,7 @@
    "pos90": 71.0
   },
   "Correction": {
-   "days": 489,
+   "days": 490,
    "med30": 4.7,
    "pos30": 64.0,
    "med90": 16.6,
@@ -522,8 +522,8 @@
    "days": 160,
    "med30": 6.9,
    "pos30": 64.0,
-   "med90": 13.4,
-   "pos90": 57.0
+   "med90": 11.5,
+   "pos90": 56.0
   }
  },
  "levels": {
@@ -531,26 +531,26 @@
   "ath_date": "2025-10-06",
   "cycle_low": 58563.0,
   "cycle_low_date": "2026-06-30",
-  "m20": 64378.0,
-  "m50": 73778.0,
-  "m100": 77249.0,
-  "m200": 71709.0,
-  "m365": 74911.0,
-  "m20w": 73738.0,
-  "m50w": 74228.0,
-  "m200w": 68161.0
+  "m20": 63613.0,
+  "m50": 73319.0,
+  "m100": 77066.0,
+  "m200": 71612.0,
+  "m365": 74826.0,
+  "m20w": 73549.0,
+  "m50w": 74148.0,
+  "m200w": 68342.0
  },
- "vol30": 45.8,
- "move7": 6.3,
- "move30": 13.1,
+ "vol30": 46.4,
+ "move7": 6.4,
+ "move30": 13.3,
  "cycle": {
-  "days_since_ath": 418,
-  "dd": -52.5,
-  "days_since_low": 151,
-  "rally_from_low": 1.3,
-  "days_since_halving": 953,
+  "days_since_ath": 419,
+  "dd": -52.0,
+  "days_since_low": 152,
+  "rally_from_low": 2.4,
+  "days_since_halving": 954,
   "next_halving": "2028-04-15",
-  "days_to_halving": 504,
+  "days_to_halving": 503,
   "cycle_year": 2
  },
  "season": {
@@ -611,11 +611,11 @@
    "w52": 0.35
   },
   "gld": {
-   "w13": 0.66,
+   "w13": 0.67,
    "w52": 0.32
   },
   "uup": {
-   "w13": 0.03,
+   "w13": 0.02,
    "w52": -0.17
   },
   "tlt": {
@@ -644,25 +644,25 @@
  },
  "backtest": {
   "strategy": {
-   "cagr": 0.919,
+   "cagr": 0.92,
    "vol": 0.511,
-   "sharpe": 1.489,
+   "sharpe": 1.49,
    "maxdd": -0.498,
-   "multiple": 2364.322
+   "multiple": 2377.258
   },
   "old": {
-   "cagr": 0.689,
+   "cagr": 0.688,
    "vol": 0.506,
    "sharpe": 1.246,
    "maxdd": -0.603,
-   "multiple": 514.777
+   "multiple": 514.834
   },
   "buyhold": {
-   "cagr": 0.55,
+   "cagr": 0.551,
    "vol": 0.662,
-   "sharpe": 0.964,
+   "sharpe": 0.965,
    "maxdd": -0.838,
-   "multiple": 184.994
+   "multiple": 186.997
   },
   "exposure": 0.701,
   "old_exposure": 0.635,
@@ -671,7 +671,7 @@
   "cash": "3-month T-bill"
  },
  "data_freshness": {
-  "btc": "2026-11-28",
+  "btc": "2026-11-29",
   "uup": "2026-11-27",
   "hyg": "2026-11-27",
   "tlt": "2026-11-27",
@@ -683,19 +683,24 @@
  },
  "notes": [
   {
-   "text": "Bitcoin traded at $58,969 as of Nov 29, 2026 12:21 UTC, down 0.58% on the day, with 24-hour volume of $14.07 billion, down 47.1% from the previous day.",
-   "source": "TokenPost",
-   "url": "https://www.tokenpost.com/news/investing/64498"
-  },
-  {
-   "text": "Alternative.me's Crypto Fear & Greed Index registered 11 out of 100 on Sunday Nov 29, 2026, against 10 the previous day and 11 a week earlier, a 17th consecutive day in extreme fear.",
+   "text": "Bitcoin fell below $59,000 on Monday Nov 30, 2026, hitting an intraday low of $58,500 at 11:35 a.m. after twice breaching $60,000 earlier in the session, while Strategy disclosed the purchase of 1,195 BTC for $71.5 million, taking its holdings to 852,500 BTC.",
    "source": "Bitcoin.com News",
-   "url": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/"
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
   },
   {
-   "text": "US spot Bitcoin ETFs have recorded roughly $5.39 billion of net outflows in November 2026 through Nov 29, passing June 2026's previous monthly record of about $4.51 billion.",
-   "source": "Bitcoin.com News (SoSoValue data)",
-   "url": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/"
+   "text": "Bitcoin ended its steepest monthly decline since 2022, trading down 2.11% at $58,690 early on the evening of Nov 30, 2026, with more than $350 billion wiped from crypto market capitalization during November.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/crypto-market-today-nov-30-crypto-sell-off-deepens-as-bitcoin-heads-for-its-worst-month-since-2022-is-more-pain-ahead-for-crypto-investors/"
+  },
+  {
+   "text": "US spot Bitcoin ETFs recorded $5.8 billion of net outflows in November 2026 through Nov 27, with 17 of 19 trading days in outflow, the largest being Nov 20 at $669.2 million; IBIT alone accounted for $4.8 billion of it.",
+   "source": "TFTC (ETF flow tracker)",
+   "url": "https://www.tftc.io/bitcoin-etf-flows/november-2026"
+  },
+  {
+   "text": "The Crypto Fear & Greed Index read 19 out of 100, extreme fear, on Nov 30, 2026, against 11 the previous day and 11 a week earlier, with Bitcoin dominance at 57.9% and the total crypto market at $2.05 trillion.",
+   "source": "The Daily Coins",
+   "url": "https://thedailycoins.io/2026/11/crypto-market-today-2026-11-30/"
   },
   {
    "text": "The next scheduled US macro releases are the October Job Openings and Labor Turnover Survey on Tuesday Dec 1, 2026 at 10:00 a.m. ET and the November Employment Situation report on Friday Dec 4, 2026 at 8:30 a.m. ET.",
