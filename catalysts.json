@@ -82,5 +82,11 @@
   "time": "08:30",
   "event": "Producer prices (December)",
   "feeds": "Market event"
+ },
+ {
+  "date": "2027-01-15",
+  "time": "08:30",
+  "event": "Import and export prices (December)",
+  "feeds": "Market event"
  }
 ]
