@@ -1,11 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "time": "08:30",
-  "event": "CPI inflation (November)",
-  "feeds": "Stocks desk input"
- },
- {
   "date": "2026-12-15",
   "time": "08:30",
   "event": "Producer prices (November)",

@@ -1,23 +1,23 @@
 {
- "asof": "2026-12-10",
- "generated": "2026-12-10 22:20 UTC",
- "spy": 703.43,
- "qqq": 632.42,
+ "asof": "2026-12-11",
+ "generated": "2026-12-11 22:11 UTC",
+ "spy": 705.37,
+ "qqq": 640.39,
  "spy_chg": {
-  "d1": -2.9,
-  "d5": -4.8,
-  "d21": -6.2,
-  "ytd": 3.2
+  "d1": 0.3,
+  "d5": -3.1,
+  "d21": -7.2,
+  "ytd": 3.4
  },
  "qqq_chg": {
-  "d1": -3.3,
-  "d5": -5.9,
-  "d21": -6.3,
-  "ytd": 2.9
+  "d1": 1.3,
+  "d5": -2.2,
+  "d21": -7.2,
+  "ytd": 4.2
  },
  "regime": "Correction",
  "regime_since": "2026-11-23",
- "regime_days": 18,
+ "regime_days": 19,
  "prev_regime": "Neutral",
  "signal": "Bearish",
  "exposure": 0.5,
@@ -37,13 +37,13 @@
   "Bearish": 0.0
  },
  "macro_gate": {
-  "value": -0.236,
+  "value": -0.234,
   "threshold": -0.25,
   "confirmed": false
  },
  "recovery": {
   "threshold": -0.2,
-  "dd": -9.7,
+  "dd": -9.5,
   "above_m50": false,
   "m50_rising": false,
   "active": false,
@@ -55,7 +55,7 @@
   "cpi_max": 0.04,
   "stop": 0.07,
   "low20": 689.81,
-  "off_low": 2.0,
+  "off_low": 2.3,
   "cpi": 3.7,
   "cpi_ok": true,
   "active": false,
@@ -172,21 +172,21 @@
    ]
   }
  ],
- "score": -0.264,
- "score_5d": -0.151,
- "score_21d": 0.032,
- "score_pctile": 13,
+ "score": -0.289,
+ "score_5d": -0.172,
+ "score_21d": 0.052,
+ "score_pctile": 12,
  "thresholds": {
   "bull": 0.15,
   "bear": -0.1,
   "gate": -0.25
  },
  "groups": {
-  "trend": -0.442,
-  "momentum": -0.696,
-  "internals": -0.554,
-  "macro": -0.236,
-  "volatility": -0.144,
+  "trend": -0.43,
+  "momentum": -0.692,
+  "internals": -0.507,
+  "macro": -0.234,
+  "volatility": -0.136,
   "calendar": 0.637
  },
  "group_weights": {
@@ -203,17 +203,17 @@
    "group": "trend",
    "label": "SPY vs 200-day MA",
    "weight": 0.105,
-   "signal": -0.79,
-   "reading": "\u22124.3% vs $735.25",
-   "contribution": -0.083
+   "signal": -0.77,
+   "reading": "\u22124.1% vs $735.34",
+   "contribution": -0.081
   },
   {
    "key": "f_vs50",
    "group": "trend",
    "label": "SPY vs 50-day MA",
    "weight": 0.06,
-   "signal": -0.99,
-   "reading": "\u22126.2% vs $750.09",
+   "signal": -0.98,
+   "reading": "\u22125.8% vs $748.91",
    "contribution": -0.059
   },
   {
@@ -221,9 +221,9 @@
    "group": "trend",
    "label": "200-day MA slope",
    "weight": 0.045,
-   "signal": 0.53,
-   "reading": "+0.58% over a month",
-   "contribution": 0.024
+   "signal": 0.5,
+   "reading": "+0.55% over a month",
+   "contribution": 0.023
   },
   {
    "key": "f_cross",
@@ -239,36 +239,36 @@
    "group": "trend",
    "label": "Distance from 52-week high",
    "weight": 0.06,
-   "signal": -0.73,
-   "reading": "\u22129.7% from the 52-week high",
-   "contribution": -0.044
+   "signal": -0.7,
+   "reading": "\u22129.5% from the 52-week high",
+   "contribution": -0.042
   },
   {
    "key": "f_mom63",
    "group": "momentum",
    "label": "3-month return",
    "weight": 0.05,
-   "signal": -0.87,
-   "reading": "\u22128.0%",
-   "contribution": -0.043
+   "signal": -0.84,
+   "reading": "\u22127.3%",
+   "contribution": -0.042
   },
   {
    "key": "f_mom126",
    "group": "momentum",
    "label": "6-month return",
    "weight": 0.05,
-   "signal": -0.52,
-   "reading": "\u22124.7%",
-   "contribution": -0.026
+   "signal": -0.55,
+   "reading": "\u22124.9%",
+   "contribution": -0.027
   },
   {
    "key": "f_semis",
    "group": "internals",
    "label": "Semiconductors vs S&P (SMH/SPY)",
    "weight": 0.05,
-   "signal": -1.0,
-   "reading": "SMH/SPY \u221220.9% in 3 months",
-   "contribution": -0.05
+   "signal": -0.99,
+   "reading": "SMH/SPY \u221214.9% in 3 months",
+   "contribution": -0.049
   },
   {
    "key": "f_breadth",
@@ -276,15 +276,15 @@
    "label": "Equal-weight vs cap-weight (RSP/SPY)",
    "weight": 0.04,
    "signal": 0.99,
-   "reading": "RSP/SPY +7.3% in 3 months",
-   "contribution": 0.04
+   "reading": "RSP/SPY +6.3% in 3 months",
+   "contribution": 0.039
   },
   {
    "key": "f_credit",
    "group": "internals",
    "label": "High-yield vs Treasuries (HYG/IEF)",
    "weight": 0.04,
-   "signal": -0.91,
+   "signal": -0.92,
    "reading": "HYG/IEF \u22123.9% in 3 months",
    "contribution": -0.037
   },
@@ -293,18 +293,18 @@
    "group": "internals",
    "label": "Discretionary vs staples (XLY/XLP)",
    "weight": 0.03,
-   "signal": -0.84,
-   "reading": "XLY/XLP \u22126.1% in 3 months",
-   "contribution": -0.025
+   "signal": -0.59,
+   "reading": "XLY/XLP \u22123.4% in 3 months",
+   "contribution": -0.018
   },
   {
    "key": "f_global",
    "group": "internals",
    "label": "Emerging markets vs S&P (EEM/SPY)",
    "weight": 0.02,
-   "signal": -0.94,
-   "reading": "EEM/SPY \u22128.7% in 3 months",
-   "contribution": -0.019
+   "signal": -0.85,
+   "reading": "EEM/SPY \u22126.4% in 3 months",
+   "contribution": -0.017
   },
   {
    "key": "f_distr",
@@ -312,7 +312,7 @@
    "label": "Distribution days (25 sessions)",
    "weight": 0.02,
    "signal": -1.0,
-   "reading": "9 in the last 25 sessions",
+   "reading": "8 in the last 25 sessions",
    "contribution": -0.02
   },
   {
@@ -356,8 +356,8 @@
    "group": "macro",
    "label": "US dollar trend (UUP, inverted)",
    "weight": 0.0325,
-   "signal": -0.96,
-   "reading": "UUP +7.8% in 3 months",
+   "signal": -0.94,
+   "reading": "UUP +7.1% in 3 months",
    "contribution": -0.031
   },
   {
@@ -374,9 +374,9 @@
    "group": "volatility",
    "label": "Realized volatility (21-day)",
    "weight": 0.045,
-   "signal": -0.87,
-   "reading": "27.6% annualized",
-   "contribution": -0.039
+   "signal": -0.85,
+   "reading": "27.0% annualized",
+   "contribution": -0.038
   },
   {
    "key": "f_vix",
@@ -384,7 +384,7 @@
    "label": "VIX capitulation (contrarian)",
    "weight": 0.03,
    "signal": 0.0,
-   "reading": "VIX 26.2",
+   "reading": "VIX 23.2",
    "contribution": 0.0
   },
   {
@@ -416,13 +416,13 @@
   }
  ],
  "analog": {
-  "n": 265,
-  "med21": 0.9,
-  "med63": 4.5,
-  "pos63": 63.0,
-  "q10_63": -9.9,
-  "q90_63": 12.7,
-  "dd10": 48.0
+  "n": 237,
+  "med21": 1.3,
+  "med63": 5.0,
+  "pos63": 64.0,
+  "q10_63": -9.0,
+  "q90_63": 13.4,
+  "dd10": 43.0
  },
  "by_regime": {
   "Bearish": {
@@ -440,7 +440,7 @@
    "dd10": 16.0
   },
   "Correction": {
-   "days": 419,
+   "days": 420,
    "med63": 6.7,
    "pos63": 86.0,
    "med126": 12.0,
@@ -464,19 +464,19 @@
  "levels": {
   "ath": 779.09,
   "ath_date": "2026-10-06",
-  "dd": -9.7,
-  "m20": 727.86,
-  "m50": 750.09,
-  "m100": 756.41,
-  "m200": 735.25,
-  "q_m50": 690.75,
-  "q_m200": 685.96,
-  "q_dd": -16.7
+  "dd": -9.5,
+  "m20": 725.27,
+  "m50": 748.91,
+  "m100": 755.99,
+  "m200": 735.34,
+  "q_m50": 688.72,
+  "q_m200": 686.12,
+  "q_dd": -15.7
  },
  "vol": {
-  "rv21": 27.6,
-  "vix": 26.2,
-  "move21": 7.6
+  "rv21": 27.0,
+  "vix": 23.2,
+  "move21": 6.7
  },
  "macro": {
   "tb3": 4.12,
@@ -494,81 +494,81 @@
  "cycle": {
   "pres_year": 2,
   "bull_start": "2022-10-12",
-  "bull_days": 1520,
-  "bull_gain": 97.3
+  "bull_days": 1521,
+  "bull_gain": 97.8
  },
  "backtest": {
   "SPY": {
    "strategy": {
     "cagr": 0.1362,
     "vol": 0.1379,
-    "sharpe": 0.869,
+    "sharpe": 0.8693,
     "maxdd": -0.1941,
-    "multiple": 21.1247
+    "multiple": 21.1562
    },
    "enhanced": {
     "cagr": 0.1497,
     "vol": 0.1566,
-    "sharpe": 0.8587,
+    "sharpe": 0.859,
     "maxdd": -0.2211,
-    "multiple": 28.0246
+    "multiple": 28.0664
    },
    "old": {
     "cagr": 0.0874,
     "vol": 0.1044,
     "sharpe": 0.6886,
     "maxdd": -0.1441,
-    "multiple": 7.4059
+    "multiple": 7.4071
    },
    "buyhold": {
-    "cagr": 0.1095,
+    "cagr": 0.1096,
     "vol": 0.1867,
-    "sharpe": 0.5568,
+    "sharpe": 0.5574,
     "maxdd": -0.5542,
-    "multiple": 11.9661
+    "multiple": 11.9999
    },
    "exposure": 0.876,
    "enh_exposure": 1.04,
    "old_exposure": 0.733,
    "trades": 91,
    "old_trades": 132,
-   "years": 23.893
+   "years": 23.897
   },
   "QQQ": {
    "strategy": {
-    "cagr": 0.1775,
+    "cagr": 0.1778,
     "vol": 0.1725,
-    "sharpe": 0.9331,
+    "sharpe": 0.9345,
     "maxdd": -0.2403,
-    "multiple": 49.6229
+    "multiple": 49.9403
    },
    "enhanced": {
-    "cagr": 0.1931,
+    "cagr": 0.1934,
     "vol": 0.1992,
-    "sharpe": 0.8993,
+    "sharpe": 0.9005,
     "maxdd": -0.2673,
-    "multiple": 67.9077
+    "multiple": 68.3421
    },
    "old": {
     "cagr": 0.1085,
     "vol": 0.1391,
     "sharpe": 0.6856,
     "maxdd": -0.1893,
-    "multiple": 11.7246
+    "multiple": 11.7265
    },
    "buyhold": {
-    "cagr": 0.1541,
+    "cagr": 0.1546,
     "vol": 0.2168,
-    "sharpe": 0.6895,
+    "sharpe": 0.6918,
     "maxdd": -0.5321,
-    "multiple": 30.6727
+    "multiple": 31.0601
    },
    "exposure": 0.876,
    "enh_exposure": 1.04,
    "old_exposure": 0.733,
    "trades": 91,
    "old_trades": 132,
-   "years": 23.893
+   "years": 23.897
   }
  },
  "yearly": {
@@ -736,10 +736,10 @@
    },
    {
     "year": 2026,
-    "strategy": 6.3,
-    "enhanced": 6.1,
+    "strategy": 6.4,
+    "enhanced": 6.2,
     "old": 6.0,
-    "buyhold": 4.8
+    "buyhold": 5.1
    }
   ],
   "QQQ": [
@@ -906,10 +906,10 @@
    },
    {
     "year": 2026,
-    "strategy": 5.2,
-    "enhanced": 4.1,
-    "old": 4.5,
-    "buyhold": 3.6
+    "strategy": 5.9,
+    "enhanced": 4.8,
+    "old": 4.6,
+    "buyhold": 4.9
    }
   ]
  },
@@ -918,7 +918,7 @@
    {
     "start": "2003",
     "cagr": 13.6,
-    "bh": 10.9,
+    "bh": 11.0,
     "maxdd": -19.0,
     "bh_dd": -55.0,
     "sharpe": 0.87,
@@ -936,7 +936,7 @@
    {
     "start": "2016",
     "cagr": 16.0,
-    "bh": 13.8,
+    "bh": 13.9,
     "maxdd": -19.0,
     "bh_dd": -34.0,
     "sharpe": 0.95,
@@ -944,7 +944,7 @@
    },
    {
     "start": "2020",
-    "cagr": 17.4,
+    "cagr": 17.5,
     "bh": 13.9,
     "maxdd": -19.0,
     "bh_dd": -34.0,
@@ -956,7 +956,7 @@
    {
     "start": "2003",
     "cagr": 17.8,
-    "bh": 15.4,
+    "bh": 15.5,
     "maxdd": -24.0,
     "bh_dd": -53.0,
     "sharpe": 0.93,
@@ -965,7 +965,7 @@
    {
     "start": "2010",
     "cagr": 17.6,
-    "bh": 17.6,
+    "bh": 17.7,
     "maxdd": -24.0,
     "bh_dd": -35.0,
     "sharpe": 0.93,
@@ -974,19 +974,19 @@
    {
     "start": "2016",
     "cagr": 20.8,
-    "bh": 17.9,
+    "bh": 18.0,
     "maxdd": -24.0,
     "bh_dd": -35.0,
     "sharpe": 0.99,
-    "bh_sharpe": 0.74
+    "bh_sharpe": 0.75
    },
    {
     "start": "2020",
-    "cagr": 22.3,
-    "bh": 17.9,
+    "cagr": 22.4,
+    "bh": 18.1,
     "maxdd": -24.0,
     "bh_dd": -35.0,
-    "sharpe": 0.95,
+    "sharpe": 0.96,
     "bh_sharpe": 0.67
    }
   ]
@@ -1001,21 +1001,21 @@
     "label": "VIX lifting off its low while SPY is near its high after a strong year",
     "seen": 8,
     "on": false,
-    "reading": "VIX 26.2 vs 3-month low 14.2 (+85%); last fired 2026-10-21"
+    "reading": "VIX 23.2 vs 3-month low 14.2 (+64%); last fired 2026-10-21"
    },
    {
     "key": "run",
     "label": "12-month gain of 12% or more",
     "seen": 10,
     "on": false,
-    "reading": "SPY +3.0% over 12 months"
+    "reading": "SPY +2.6% over 12 months"
    },
    {
     "key": "ext",
     "label": "SPY 6% or more above its 200-day average",
     "seen": 9,
     "on": false,
-    "reading": "\u22124.3% vs the 200-day"
+    "reading": "\u22124.1% vs the 200-day"
    },
    {
     "key": "b50",
@@ -1029,7 +1029,7 @@
     "label": "Close below the 200-day average",
     "seen": 9,
     "on": true,
-    "reading": "\u22124.3% vs the 200-day"
+    "reading": "\u22124.1% vs the 200-day"
    },
    {
     "key": "fed",
@@ -1050,7 +1050,7 @@
     "label": "Narrow leadership: equal-weight trailing by 2% or more over 3 months",
     "seen": 6,
     "on": false,
-    "reading": "RSP/SPY +7.3% in 3 months"
+    "reading": "RSP/SPY +6.3% in 3 months"
    },
    {
     "key": "curve",
@@ -1156,43 +1156,43 @@
   "study": "S&P 500 declines of 10%+ since Oct 2006"
  },
  "freshness": {
-  "SPY": "2026-12-10",
-  "QQQ": "2026-12-10",
-  "SMH": "2026-12-10",
-  "HYG": "2026-12-10",
-  "VIX": "2026-12-10",
+  "SPY": "2026-12-11",
+  "QQQ": "2026-12-11",
+  "SMH": "2026-12-11",
+  "HYG": "2026-12-11",
+  "VIX": "2026-12-11",
   "TB3MS": "2026-11",
   "GS10": "2026-11",
   "BAA": "2026-11",
   "UNRATE": "2026-11",
-  "CPI": "2026-10",
+  "CPI": "2026-11",
   "UMCSENT": "2026-10"
  },
  "notes": [
   {
-   "text": "Dec 10, 2026: November CPI held at 3.7% year over year, matching the 3.7% consensus, while core CPI rose to 2.9% from 2.6%, the highest core reading since May 2026.",
-   "source": "ForexFundamentals economic calendar",
-   "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10"
+   "text": "Dec 11, 2026: Brent crude fell more than 6% to about $83 and WTI nearly 6% to about $77, its lowest since August, after the House voted to curb the Iran war and Netanyahu was ousted in Israel.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
   },
   {
-   "text": "Dec 10, 2026: US stocks sold off hard into the close, with the Dow down 1,586.58 points (3.13%) to 49,148.59, the S&P 500 down 211.50 (2.91%) to 7,046.57, the Nasdaq Composite down 729.04 (3.03%) to 23,334.34 and the VIX up 26.51% to 26.23.",
-   "source": "Vista P Global market wrap",
-   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+   "text": "Dec 11, 2026: The energy sector (XLE) fell 4.8% on the oil slide while airlines surged, with United up 10.8%; technology rebounded as Broadcom closed up 8.7% and QQQ rose 1.3%.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/stock-market-close-oil-slide-energy-gamestop-2026-12-11"
   },
   {
-   "text": "Dec 10, 2026: the sell-off followed the Fed's 25 basis point hike on Dec 9 and a dot plot showing officials expect at least two more rate increases in 2027, with Morgan Stanley and Barclays moving to that view.",
-   "source": "Fox Business",
-   "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+   "text": "Dec 11, 2026: No US economic data or earnings releases were scheduled for the session, and market-implied odds of a Federal Reserve rate hike in January rose to roughly 74-75%.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
   },
   {
-   "text": "Dec 10, 2026: AI financing worries compounded the Fed news after Nscale paused its West Virginia data center over project financing and Nvidia's delayed 10-Q disclosed SEC and DOJ investigations; Nvidia, Apple and Alphabet each shed more than $100 billion of market value.",
-   "source": "Yahoo Finance live blog",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+   "text": "Dec 10, 2026: November CPI rose 3.7% over the prior 12 months before seasonal adjustment, in line with consensus, while core CPI rose 2.9%; seasonally adjusted, the all-items index fell 0.1% in November.",
+   "source": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
   },
   {
-   "text": "Dec 10, 2026: Nvidia fell about 5%, Microsoft 3.4%, Amazon 3.0% and Apple 2.6%, while Broadcom traded higher after its results beat estimates.",
-   "source": "Fox Business",
-   "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+   "text": "Week ended Dec 11, 2026: the S&P 500 shed about 3.2%, the Dow about 3% and the Nasdaq 2.5%, the worst week since the Nov 20 selloff.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
   }
  ]
 }
