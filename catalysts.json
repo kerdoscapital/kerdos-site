@@ -70,5 +70,23 @@
   "time": "08:30",
   "event": "Import and export prices (December)",
   "feeds": "Market event"
+ },
+ {
+  "date": "2027-01-27",
+  "time": "14:00",
+  "event": "Fed decision",
+  "feeds": "Market event"
+ },
+ {
+  "date": "2027-01-28",
+  "time": "08:30",
+  "event": "PCE inflation (December)",
+  "feeds": "Market event"
+ },
+ {
+  "date": "2027-01-28",
+  "time": "08:30",
+  "event": "GDP, advance estimate (Q4)",
+  "feeds": "Market event"
  }
 ]
