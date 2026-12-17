@@ -1,17 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "time": "08:30",
-  "event": "Retail sales (November)",
-  "feeds": "Market event"
- },
- {
-  "date": "2026-12-16",
-  "time": "09:15",
-  "event": "Industrial production (November)",
-  "feeds": "Market event"
- },
- {
   "date": "2026-12-17",
   "time": "08:30",
   "event": "Import and export prices (November)",
