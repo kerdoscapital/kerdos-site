@@ -1,11 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "time": "08:30",
-  "event": "Import and export prices (November)",
-  "feeds": "Market event"
- },
- {
   "date": "2026-12-23",
   "time": "08:30",
   "event": "PCE inflation (November)",
@@ -69,6 +63,12 @@
   "date": "2027-01-28",
   "time": "08:30",
   "event": "GDP, advance estimate (Q4)",
+  "feeds": "Market event"
+ },
+ {
+  "date": "2027-01-29",
+  "time": "08:30",
+  "event": "Employment cost index (Q4)",
   "feeds": "Market event"
  }
 ]
