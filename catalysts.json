@@ -70,5 +70,17 @@
   "time": "08:30",
   "event": "Employment cost index (Q4)",
   "feeds": "Market event"
+ },
+ {
+  "date": "2027-02-02",
+  "time": "10:00",
+  "event": "Job openings (December)",
+  "feeds": "Market event"
+ },
+ {
+  "date": "2027-02-04",
+  "time": "08:30",
+  "event": "Productivity and costs (Q4)",
+  "feeds": "Market event"
  }
 ]
