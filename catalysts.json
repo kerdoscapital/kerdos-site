@@ -82,5 +82,11 @@
   "time": "08:30",
   "event": "Productivity and costs (Q4)",
   "feeds": "Market event"
+ },
+ {
+  "date": "2027-02-05",
+  "time": "08:30",
+  "event": "Jobs report (January)",
+  "feeds": "Stocks desk input"
  }
 ]
