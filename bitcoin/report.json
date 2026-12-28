@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-25",
- "generated": "2026-12-27 04:25 UTC",
- "price": 49856.0,
- "chg1": 1.3,
- "chg7": 9.1,
- "chg30": -17.4,
- "mtd": -16.4,
- "ytd": -43.0,
+ "asof": "2026-12-26",
+ "generated": "2026-12-28 04:25 UTC",
+ "price": 49288.0,
+ "chg1": -1.1,
+ "chg7": 4.8,
+ "chg30": -18.5,
+ "mtd": -17.3,
+ "ytd": -43.7,
  "regime": "Correction",
  "regime_since": "2026-11-16",
- "regime_days": 40,
+ "regime_days": 41,
  "prev_regime": "Neutral",
  "signal": "Bearish",
  "exposure": 0.5,
@@ -24,9 +24,9 @@
   "deep_dd": -0.5,
   "deep_release": "signal turns Bullish (v4 latch)",
   "bottom_macro": -0.2,
-  "dd": -60.1,
+  "dd": -60.5,
   "deep": true,
-  "macro": -0.214,
+  "macro": -0.205,
   "above_20w": false,
   "m20w": 70893.0
  },
@@ -35,15 +35,15 @@
    "active": true,
    "m200w": 68699.0,
    "below_200w": true,
-   "ratio": 0.73,
+   "ratio": 0.72,
    "stop": 0.25
   },
   "pi": {
    "active": false,
    "days": 120,
-   "m111": 70124.0,
-   "m350x2": 142287.0,
-   "gap": -50.7,
+   "m111": 69844.0,
+   "m350x2": 142053.0,
+   "gap": -50.8,
    "last_cross": "2021-04-12"
   }
  },
@@ -248,16 +248,16 @@
   },
   {
    "year": 2026,
-   "strategy": -20.1,
-   "buyhold": -43.0,
+   "strategy": -20.5,
+   "buyhold": -43.7,
    "old": -23.3
   }
  ],
  "start_years": [
   {
    "start": "2015",
-   "cagr": 89.9,
-   "bh": 52.3,
+   "cagr": 89.8,
+   "bh": 52.2,
    "maxdd": -50.0,
    "bh_dd": -84.0,
    "sharpe": 1.47,
@@ -265,8 +265,8 @@
   },
   {
    "start": "2018",
-   "cagr": 45.7,
-   "bh": 15.2,
+   "cagr": 45.6,
+   "bh": 15.1,
    "maxdd": -50.0,
    "bh_dd": -81.0,
    "sharpe": 1.0,
@@ -274,38 +274,38 @@
   },
   {
    "start": "2021",
-   "cagr": 33.9,
-   "bh": 9.5,
+   "cagr": 33.8,
+   "bh": 9.2,
    "maxdd": -43.0,
    "bh_dd": -77.0,
-   "sharpe": 0.84,
-   "bh_sharpe": 0.39
+   "sharpe": 0.83,
+   "bh_sharpe": 0.38
   },
   {
    "start": "2023",
-   "cagr": 35.4,
-   "bh": 31.9,
+   "cagr": 35.1,
+   "bh": 31.5,
    "maxdd": -43.0,
    "bh_dd": -66.0,
    "sharpe": 0.86,
-   "bh_sharpe": 0.73
+   "bh_sharpe": 0.72
   }
  ],
- "score": -0.409,
- "score_raw": -0.393,
- "score_5d_ago": -0.446,
- "score_30d_ago": -0.304,
- "score_pctile": 11,
+ "score": -0.404,
+ "score_raw": -0.394,
+ "score_5d_ago": -0.439,
+ "score_30d_ago": -0.294,
+ "score_pctile": 12,
  "thresholds": {
   "bull": 0.2,
   "bear": -0.15
  },
- "need_bull": 0.609,
- "need_bear": 0.259,
+ "need_bull": 0.604,
+ "need_bear": 0.254,
  "groups": {
-  "trend": -0.967,
-  "momentum": -0.608,
-  "macro": -0.214,
+  "trend": -0.965,
+  "momentum": -0.639,
+  "macro": -0.205,
   "valuation": 0.55,
   "cycle": -0.295
  },
@@ -323,7 +323,7 @@
    "label": "Price vs 200-day MA",
    "weight": 0.09,
    "signal": -0.99,
-   "reading": "\u221227.2% vs $68,447",
+   "reading": "\u221227.9% vs $68,385",
    "contribution": -0.089
   },
   {
@@ -331,8 +331,8 @@
    "group": "trend",
    "label": "Price vs 20-week MA",
    "weight": 0.06,
-   "signal": -0.99,
-   "reading": "\u221229.7% vs $70,893",
+   "signal": -1.0,
+   "reading": "\u221230.5% vs $70,893",
    "contribution": -0.06
   },
   {
@@ -340,8 +340,8 @@
    "group": "trend",
    "label": "Price vs 50-week MA",
    "weight": 0.075,
-   "signal": -0.99,
-   "reading": "\u221229.9% vs $71,144",
+   "signal": -1.0,
+   "reading": "\u221230.6% vs $71,026",
    "contribution": -0.075
   },
   {
@@ -349,9 +349,9 @@
    "group": "trend",
    "label": "200-day MA slope",
    "weight": 0.045,
-   "signal": -0.81,
-   "reading": "\u22123.40% over 20 days",
-   "contribution": -0.037
+   "signal": -0.8,
+   "reading": "\u22123.28% over 20 days",
+   "contribution": -0.036
   },
   {
    "key": "f_cross",
@@ -367,9 +367,9 @@
    "group": "momentum",
    "label": "30-day return",
    "weight": 0.0525,
-   "signal": -0.82,
-   "reading": "\u221217.4%",
-   "contribution": -0.043
+   "signal": -0.84,
+   "reading": "\u221218.5%",
+   "contribution": -0.044
   },
   {
    "key": "f_mom90",
@@ -377,7 +377,7 @@
    "label": "90-day return",
    "weight": 0.0525,
    "signal": -0.88,
-   "reading": "\u221240.9%",
+   "reading": "\u221241.6%",
    "contribution": -0.046
   },
   {
@@ -385,9 +385,9 @@
    "group": "momentum",
    "label": "RSI (14-day)",
    "weight": 0.045,
-   "signal": -0.04,
-   "reading": "RSI 49.1",
-   "contribution": -0.002
+   "signal": -0.11,
+   "reading": "RSI 47.7",
+   "contribution": -0.005
   },
   {
    "key": "f_dollar",
@@ -430,9 +430,9 @@
    "group": "macro",
    "label": "Global M2 in USD",
    "weight": 0.03,
-   "signal": 0.25,
-   "reading": "+0.8% in 3 months ($105.3T, 4-economy proxy)",
-   "contribution": 0.008
+   "signal": 0.34,
+   "reading": "+1.1% in 3 months ($105.6T, 4-economy proxy)",
+   "contribution": 0.01
   },
   {
    "key": "f_vix",
@@ -449,7 +449,7 @@
    "label": "Price vs 200-week MA",
    "weight": 0.0825,
    "signal": 1.0,
-   "reading": "0.73x the 200-week MA (68,699)",
+   "reading": "0.72x the 200-week MA (68,699)",
    "contribution": 0.083
   },
   {
@@ -458,7 +458,7 @@
    "label": "Mayer multiple extremes",
    "weight": 0.0675,
    "signal": 0.0,
-   "reading": "Mayer multiple 0.73",
+   "reading": "Mayer multiple 0.72",
    "contribution": 0.0
   },
   {
@@ -467,7 +467,7 @@
    "label": "4-year cycle phase",
    "weight": 0.065,
    "signal": -0.25,
-   "reading": "445 days since ATH, 60.1% below it",
+   "reading": "446 days since ATH, 60.5% below it",
    "contribution": -0.016
   },
   {
@@ -481,13 +481,13 @@
   }
  ],
  "analog": {
-  "n": 604,
-  "med30": -1.7,
+  "n": 620,
+  "med30": -1.4,
   "pos30": 44.0,
-  "q10_30": -20.2,
-  "q90_30": 16.4,
-  "med90": -9.9,
-  "pos90": 33.0
+  "q10_30": -19.4,
+  "q90_30": 17.3,
+  "med90": -9.5,
+  "pos90": 35.0
  },
  "by_regime": {
   "Bearish": {
@@ -505,7 +505,7 @@
    "pos90": 70.0
   },
   "Correction": {
-   "days": 516,
+   "days": 517,
    "med30": 4.3,
    "pos30": 63.0,
    "med90": 16.6,
@@ -531,26 +531,26 @@
   "ath_date": "2025-10-06",
   "cycle_low": 43017.0,
   "cycle_low_date": "2026-12-05",
-  "m20": 46873.0,
-  "m50": 56606.0,
-  "m100": 69298.0,
-  "m200": 68447.0,
-  "m365": 71910.0,
+  "m20": 47017.0,
+  "m50": 56077.0,
+  "m100": 69027.0,
+  "m200": 68385.0,
+  "m365": 71806.0,
   "m20w": 70893.0,
-  "m50w": 71144.0,
+  "m50w": 71026.0,
   "m200w": 68699.0
  },
- "vol30": 91.3,
+ "vol30": 91.2,
  "move7": 12.6,
  "move30": 26.2,
  "cycle": {
-  "days_since_ath": 445,
-  "dd": -60.1,
-  "days_since_low": 20,
-  "rally_from_low": 15.9,
-  "days_since_halving": 980,
+  "days_since_ath": 446,
+  "dd": -60.5,
+  "days_since_low": 21,
+  "rally_from_low": 14.6,
+  "days_since_halving": 981,
   "next_halving": "2028-04-15",
-  "days_to_halving": 477,
+  "days_to_halving": 476,
   "cycle_year": 2
  },
  "season": {
@@ -603,27 +603,27 @@
  },
  "corr": {
   "ndx": {
-   "w13": 0.18,
-   "w52": 0.29
+   "w13": 0.17,
+   "w52": 0.3
   },
   "spx": {
-   "w13": 0.26,
-   "w52": 0.28
+   "w13": 0.27,
+   "w52": 0.29
   },
   "gld": {
-   "w13": 0.06,
-   "w52": 0.18
+   "w13": 0.09,
+   "w52": 0.2
   },
   "uup": {
-   "w13": -0.51,
-   "w52": -0.3
+   "w13": -0.56,
+   "w52": -0.31
   },
   "tlt": {
-   "w13": 0.08,
+   "w13": 0.14,
    "w52": -0.05
   },
   "hyg": {
-   "w13": 0.31,
+   "w13": 0.51,
    "w52": 0.24
   }
  },
@@ -633,7 +633,7 @@
   "tlt": 79.67,
   "vix": 14.8,
   "net_liq": 5.561,
-  "gm2_usd": 105.3,
+  "gm2_usd": 105.6,
   "spx": 7431.0,
   "ndx": 28004.0,
   "gld": 332.44,
@@ -644,25 +644,25 @@
  },
  "backtest": {
   "strategy": {
-   "cagr": 0.899,
+   "cagr": 0.898,
    "vol": 0.511,
-   "sharpe": 1.469,
+   "sharpe": 1.468,
    "maxdd": -0.498,
-   "multiple": 2189.135
+   "multiple": 2176.788
   },
   "old": {
-   "cagr": 0.684,
-   "vol": 0.505,
+   "cagr": 0.683,
+   "vol": 0.504,
    "sharpe": 1.242,
    "maxdd": -0.603,
-   "multiple": 516.345
+   "multiple": 516.403
   },
   "buyhold": {
-   "cagr": 0.523,
+   "cagr": 0.522,
    "vol": 0.664,
-   "sharpe": 0.937,
+   "sharpe": 0.936,
    "maxdd": -0.838,
-   "multiple": 155.478
+   "multiple": 153.707
   },
   "exposure": 0.7,
   "old_exposure": 0.631,
@@ -671,7 +671,7 @@
   "cash": "3-month T-bill"
  },
  "data_freshness": {
-  "btc": "2026-12-25",
+  "btc": "2026-12-26",
   "uup": "2026-12-24",
   "hyg": "2026-12-24",
   "tlt": "2026-12-24",
@@ -683,29 +683,29 @@
  },
  "notes": [
   {
-   "text": "Bitcoin closed Christmas Day, 25 December 2026, at about $49,865 on the BRTI index, up roughly 1.4% on the day after touching an intraday high near $51,340 before fading.",
-   "source": "The Crypto Basic",
-   "url": "https://thecryptobasic.com/2026/12/26/crypto-price-analysis-btc-xrp-tao-pump-and-hype-dec-26-bitcoin-ends-christmas-day-at-49865-as-xrp-holds-0-80/"
+   "text": "Bitcoin rose 1.02% to $49,799.82 on Sunday 27 December 2026, holding near the $50,000 mark as crypto markets traded on subdued year-end volume.",
+   "source": "Yahoo Finance / Motley Fool",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-27-220744971.html"
   },
   {
-   "text": "Through Boxing Day, 26 December 2026, Bitcoin held just under $50,000, trading around $49,200-$49,400 and leaving the month down roughly 17%.",
-   "source": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+   "text": "US spot Bitcoin ETFs took in about $281.7 million of net inflows on Christmas Eve, 24 December 2026, the largest single day since early December after several weeks of withdrawals.",
+   "source": "TFTC (SoSoValue data)",
+   "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
   },
   {
-   "text": "US spot Bitcoin ETFs took in $281.7m of net inflows on Thursday 24 December 2026, reversing $274.1m of outflows earlier that week and leaving the holiday week a net +$7.6m.",
-   "source": "Stablecoin Insider",
-   "url": "https://stablecoininsider.org/bitcoin-etf-inflows-281-million-christmas-eve-2026/"
+   "text": "US spot Bitcoin ETFs are still running a net outflow of roughly $1.7 billion for December 2026 across 18 trading days, with IBIT down about $1.4 billion on the month.",
+   "source": "TFTC (SoSoValue data)",
+   "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
   },
   {
-   "text": "IBIT short interest hit a reported record 79.45m shares at the 15 December 2026 settlement, 6.4% of shares outstanding and up about 55% from the end of November.",
-   "source": "The Cryptonomist",
-   "url": "https://en.cryptonomist.ch/2026/12/26/ibit-short-interest/"
+   "text": "Minutes of the Federal Reserve's 9 December 2026 meeting are expected on Wednesday 30 December 2026, the same morning as the December Chicago PMI at 9:45 a.m. ET.",
+   "source": "The Rio Times",
+   "url": "https://riotimesonline.com/key-market-events-for-the-week-of-december-28-january-1-2027"
   },
   {
-   "text": "The holiday-shortened week ahead carries the November advance goods trade balance and the Dallas Fed manufacturing index on Monday 28 December 2026, Case-Shiller home prices on 29 December and Chicago PMI on 30 December, with US markets closed Friday 1 January 2027.",
-   "source": "eOption",
-   "url": "https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+   "text": "The US bond market closes early at 2 p.m. ET on Thursday 31 December 2026, and US equity and bond markets are shut on Friday 1 January 2027 for New Year's Day.",
+   "source": "The Rio Times",
+   "url": "https://riotimesonline.com/key-market-events-for-the-week-of-december-28-january-1-2027"
   }
  ]
 }
