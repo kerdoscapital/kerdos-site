@@ -1,6 +1,6 @@
 {
  "hold_sessions": 5,
- "generated": "2026-12-28 22:24 UTC",
+ "generated": "2026-12-29 04:33 UTC",
  "stocks": {
   "asof": "2026-12-28",
   "price": 738.72,
@@ -13,26 +13,26 @@
    }
   ],
   "up": [],
-  "secs": 2.9
+  "secs": 3.5
  },
  "bitcoin": {
-  "asof": "2026-12-26",
-  "price": 49288,
+  "asof": "2026-12-27",
+  "price": 49232,
   "exposure": 0.5,
   "down": [
    {
     "price": 35999.0,
-    "move": -27.0,
+    "move": -26.9,
     "exposure": 0.0
    }
   ],
   "up": [
    {
-    "price": 71214.0,
-    "move": 44.5,
+    "price": 70114.0,
+    "move": 42.4,
     "exposure": 1.0
    }
   ],
-  "secs": 12.6
+  "secs": 16.0
  }
 }
