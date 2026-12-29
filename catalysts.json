@@ -82,5 +82,11 @@
   "time": "08:30",
   "event": "CPI inflation (January)",
   "feeds": "Stocks desk input"
+ },
+ {
+  "date": "2027-02-12",
+  "time": "08:30",
+  "event": "Producer prices (January)",
+  "feeds": "Market event"
  }
 ]
