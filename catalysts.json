@@ -1,11 +1,5 @@
 [
  {
-  "date": "2026-12-30",
-  "time": "14:00",
-  "event": "Fed meeting minutes",
-  "feeds": "Market event"
- },
- {
   "date": "2027-01-05",
   "time": "10:00",
   "event": "Job openings (November)",
