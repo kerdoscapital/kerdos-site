@@ -1,6 +1,6 @@
 {
  "hold_sessions": 5,
- "generated": "2027-01-01 04:35 UTC",
+ "generated": "2027-01-01 22:10 UTC",
  "stocks": {
   "asof": "2026-12-31",
   "price": 723.11,
@@ -33,6 +33,6 @@
     "exposure": 1.0
    }
   ],
-  "secs": 15.5
+  "secs": 13.4
  }
 }
